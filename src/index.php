@@ -17,6 +17,10 @@
       main {
         align-content: center
       }
+
+      h1 {
+        text-align: center;
+      }
     </style>
 </head>
 <body>
