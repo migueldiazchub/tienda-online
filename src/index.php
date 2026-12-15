@@ -13,6 +13,11 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css?family=Inter"
     />
+    <style>
+      main {
+        align-content: center
+      }
+    </style>
 </head>
 <body>
     <header>
@@ -39,5 +44,8 @@
         >
       </nav>
     </header>
+    <main>
+      <h1>Critical Role</h1>
+    </main>
 </body>
 </html>
