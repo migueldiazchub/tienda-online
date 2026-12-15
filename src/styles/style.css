@@ -161,7 +161,7 @@ main {
 .shop-item:hover {
   color: black;
   background-color: var(--secondary-color);
-  border: 5px solid black;
+  border: 5px solid var(--accent-color);
 }
 
 .shop-item-image {
