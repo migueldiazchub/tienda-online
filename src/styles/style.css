@@ -6,6 +6,7 @@
 :root {
   font-family: Inter;
 
+  --bg-color: #cdd4da;
   --primary-color: #a1b0be;
   --secondary-color: #bddefd;
   --accent-color: #31516f;
@@ -17,6 +18,7 @@
 
 body {
   color: var(--text-color);
+  background-color: var(--bg-color);
 }
 
 button,
